@@ -75,6 +75,26 @@
       ]
     },
     {
+      "id": "pwsh2",
+      "device": "PW-SH2",
+      "images": [
+        { "sha256": "ad018c67ada6701ce9909c03fc8238498f313ac55e383099d26f264eb83be54e", "length": 30719676, "description": "CE V120, slot A" }
+      ],
+      "modules": [
+        { "name": "board.dll", "file": "inputs/brain-drivers-pwsh2/board.dll" },
+        { "name": "ddraw_mx28.dll", "file": "inputs/brain-display-pwsh2.dll" },
+        { "name": "touchraw.dll", "file": "inputs/brain-drivers-pwsh2/touchraw.dll" },
+        { "name": "backlight.dll", "file": "inputs/brain-drivers-pwsh2/backlight.dll" }
+      ],
+      "registry": ["profiles/registry/board.reg", "profiles/registry/crash-handler.reg"],
+      "wordPatches": ["profiles/patches/ymu818-volume-pwsh2-v120.json"],
+      "cardFiles": [
+        { "path": "pwsh2-boot/pwsh2/explorer.exe", "file": "binaries/explorer.exe" },
+        { "path": "pwsh2-boot/pwsh2/Windows/StartUp/Keymap.lnk", "file": "profiles/startup/keymap.lnk" },
+        { "path": "pwsh2-boot/pwsh2/Windows/Programs/Keyboard Help.lnk", "file": "profiles/startup/keyboard-help.lnk" }
+      ]
+    },
+    {
       "id": "pwsb1",
       "device": "PW-SB1",
       "images": [
@@ -111,24 +131,6 @@
         { "path": "pwsh2-boot/pwsh4/explorer.exe", "file": "binaries/explorer.exe" },
         { "path": "pwsh2-boot/pwsh4/Windows/StartUp/Keymap.lnk", "file": "profiles/startup/keymap.lnk" },
         { "path": "pwsh2-boot/pwsh4/Windows/Programs/Keyboard Help.lnk", "file": "profiles/startup/keyboard-help.lnk" }
-      ]
-    },
-    {
-      "id": "pwsh3",
-      "device": "PW-SH3",
-      "images": [
-        { "sha256": "96af6ef1c3c04018b69bade9ff2882fc335147f8fd4e13fa5aac4be7c4f9d34b", "length": 30721008, "description": "PW-SA3 slot B" }
-      ],
-      "modules": [
-        { "name": "board.dll", "file": "inputs/brain-drivers-pwsh4/board.dll" },
-        { "name": "ddraw_mx28.dll", "file": "inputs/brain-display-pwsh4.dll" },
-        { "name": "touchraw.dll", "file": "inputs/brain-drivers-pwsh4/touchraw.dll" },
-        { "name": "backlight.dll", "file": "inputs/brain-drivers-pwsh4/backlight.dll" }
-      ],
-      "registry": ["profiles/registry/board.reg", "profiles/registry/touch-areas-pwsh4.reg"],
-      "wordPatches": ["profiles/patches/sx8650-width-pwsh4.json"],
-      "cardFiles": [
-        { "path": "pwsh2-boot/pwsh3/explorer.exe", "file": "binaries/explorer.exe" }
       ]
     },
     {
