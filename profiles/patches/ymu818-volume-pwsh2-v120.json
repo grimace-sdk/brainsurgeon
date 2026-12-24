@@ -1,0 +1,17 @@
+{
+  "module": "ymu818_wavdev.dll",
+  "image": "PW-SH2 slot A, sha256 ad018c67ada6701ce9909c03fc8238498f313ac55e383099d26f264eb83be54e",
+  "words": [
+    { "address": "c07d8688", "original": "e5923004", "replacement": "e582005c", "purpose": "SetMasterVolume: str r0, [r2, #0x5c], the output DeviceContext gain" },
+    { "address": "c07d868c", "original": "e2820004", "replacement": "e2820050", "purpose": "SetMasterVolume: add r0, r2, #0x50, the output DeviceContext" },
+    { "address": "c07d8690", "original": "e593301c", "replacement": "ebffedff", "purpose": "SetMasterVolume: bl 0xc07d3e94, RecalcAllGains" },
+    { "address": "c07d8694", "original": "e1a0e00f", "replacement": "e3a00000", "purpose": "SetMasterVolume: mov r0, #0, MMSYSERR_NOERROR" },
+    { "address": "c07d8698", "original": "e12fff13", "replacement": "e8bd4010", "purpose": "SetMasterVolume: pop {r4, lr}" },
+    { "address": "c07d869c", "original": "e5943000", "replacement": "e12fff1e", "purpose": "SetMasterVolume: bx lr" },
+    { "address": "c07d86bc", "original": "c07e9030", "replacement": "c07e8fe0", "purpose": "SetMasterVolume literal: g_pHWContext instead of the mixer control list" },
+    { "address": "c07d86cc", "original": "e5923004", "replacement": "e592005c", "purpose": "GetMasterVolume: ldr r0, [r2, #0x5c], the output DeviceContext gain" },
+    { "address": "c07d86d0", "original": "e2820004", "replacement": "e49de004", "purpose": "GetMasterVolume: pop {lr}" },
+    { "address": "c07d86d4", "original": "e5933020", "replacement": "e12fff1e", "purpose": "GetMasterVolume: bx lr" },
+    { "address": "c07d86e8", "original": "c07e9030", "replacement": "c07e8fe0", "purpose": "GetMasterVolume literal: g_pHWContext instead of the mixer control list" }
+  ]
+}
